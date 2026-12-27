@@ -1,0 +1,9 @@
+version: "0.1.0"
+dependencies:
+  cmake_utilities: 0.*
+  idf: '>=5.4'
+description: Driver for the TCA9535 16-bit I2C IO expander
+issues: https://github.com/Nicolai-Electronics/esp32-component-tca9535/issues
+license: MIT
+repository: git://github.com/Nicolai-Electronics/esp32-component-tca9535.git
+url: https://github.com/Nicolai-Electronics/esp32-component-tca9535
